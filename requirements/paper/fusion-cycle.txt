@@ -2,5 +2,5 @@
 torch==2.7.1
 torchvision==0.22.1
 chemprop==2.2.1
-lightning==2.5.1
+lightning==2.6.6
 packaging==24.2
