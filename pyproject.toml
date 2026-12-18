@@ -1,0 +1,75 @@
+[project]
+name = "msol"
+version = "0.1.0"
+description = "Jouyban-Acree J-parameter solubility models for binary solvent mixtures (standalone)."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "rdkit>=2023.3.1,<2025.0.0",
+    "scikit-learn>=1.4.0,<1.5.3",
+    "scikit-mol>=0.5.3,<0.6.0",
+    "autogluon-tabular==1.5.0",
+    "numpy>=1.25.0,<2.1.4",
+    "pandas>=2.2.3,<3.0.0",
+    "scipy>=1.11.0",
+    "matplotlib>=3.10.0,<4.0.0",
+    "cycler>=0.12.0",
+    "chemicals>=1.3.3,<2.0.0",
+    "python-dotenv>=1.1.0,<2.0.0",
+    "requests>=2.31.0",
+    "typing-extensions>=4.9.0",
+    # Semi-empirical few-shot models (scripts/05_few_shot_comparison.py): thermo
+    # supplies the UNIFAC group tables (UFSG/UFIP) the Regressed-UNIFAC model
+    # augments; lmfit does the per-solute non-linear fits both models rely on
+    # (UNIFAC dH_fus/T_m + group interactions; Lovette Hansen x1-x4).
+    "thermo>=0.2.27,<1.0.0",
+    "lmfit>=1.2,<2.0.0",
+    # Tukey HSD multiple-comparisons test for the comparison-chart significance
+    # panels (scripts/04_compare_models.py, scripts/05_few_shot_comparison.py).
+    "statsmodels>=0.14.0,<1.0.0",
+]
+
+[project.optional-dependencies]
+serving = [
+    "mlflow>=3.18.0,<4.0",
+]
+# Only needed to *regenerate* the Fusion-Cycle ln-gamma cache from scratch.
+# Inference itself is run from a cloned Fusion-Cycle checkout (see README);
+# these mirror that project's runtime so `FusionCycle(backend="local")` can import it.
+fusion-cycle = [
+    "torch>=2.0",
+    "lightning>=2.6.6,<3.0.0",
+    "chemprop>=2.2.1,<3.0.0",
+]
+dev = [
+    "pytest>=9.0.3,<10.0",
+    "ruff>=0.14,<1.0",
+]
+docs = [
+    "mkdocs-material>=9.8.2,<10.0",
+    "pymdown-extensions>=11.0.1,<14.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/msol"]
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+# Numbered entry-point scripts aren't importable modules; lint them all the same.
+extend-include = ["scripts/*.py"]
+# Scientific captures preserve exact historical source bytes, not lintable code.
+extend-exclude = ["data"]
+
+[tool.ruff.lint]
+# pycodestyle errors, pyflakes, and import sorting (isort).
+select = ["E", "F", "I"]
+# The formatter owns code line length; don't fight long docstring/comment lines.
+ignore = ["E501"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

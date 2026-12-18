@@ -1,0 +1,667 @@
+{
+ "name": "conceptual_figure",
+ "mode": "design",
+ "format": "journal",
+ "widthMM": 183,
+ "heightMM": 72,
+ "W": 518.740157480315,
+ "H": 204.0944881889764,
+ "texts": [
+  {
+   "s": "Learned model",
+   "role": "label",
+   "box": {
+    "x": 138.2495880126953,
+    "y": 4.249876022338867,
+    "w": 43.500797271728516,
+    "h": 9.000164985656738
+   },
+   "size": 6.5,
+   "minSize": 6.5,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#8C8C8C",
+   "halo": false,
+   "rotate": 0,
+   "italic": false,
+   "weight": "normal"
+  },
+  {
+   "s": "Learned quantities",
+   "role": "label",
+   "box": {
+    "x": 205.48971557617188,
+    "y": 4.249876022338867,
+    "w": 55.02054214477539,
+    "h": 9.000164985656738
+   },
+   "size": 6.5,
+   "minSize": 6.5,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#8C8C8C",
+   "halo": false,
+   "rotate": 0,
+   "italic": false,
+   "weight": "normal"
+  },
+  {
+   "s": "Physical model",
+   "role": "label",
+   "box": {
+    "x": 294.1968688964844,
+    "y": 4.249876022338867,
+    "w": 43.60626983642578,
+    "h": 9.000164985656738
+   },
+   "size": 6.5,
+   "minSize": 6.5,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#8C8C8C",
+   "halo": false,
+   "rotate": 0,
+   "italic": false,
+   "weight": "normal"
+  },
+  {
+   "s": "Prediction",
+   "role": "label",
+   "box": {
+    "x": 399.8239440917969,
+    "y": 4.249876022338867,
+    "w": 30.35211944580078,
+    "h": 9.000164985656738
+   },
+   "size": 6.5,
+   "minSize": 6.5,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#8C8C8C",
+   "halo": false,
+   "rotate": 0,
+   "italic": false,
+   "weight": "normal"
+  },
+  {
+   "s": "Inputs",
+   "role": "label",
+   "box": {
+    "x": 43.46464538574219,
+    "y": 22.499860763549805,
+    "w": 21.07069969177246,
+    "h": 9.750179290771484
+   },
+   "size": 7,
+   "minSize": 7,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#000000",
+   "halo": false,
+   "rotate": 0,
+   "italic": false,
+   "weight": "bold"
+  },
+  {
+   "s": "Solute",
+   "role": "label",
+   "box": {
+    "x": 45.24592971801758,
+    "y": 109.71966552734375,
+    "w": 17.508134841918945,
+    "h": 7.500137805938721
+   },
+   "size": 6,
+   "minSize": 6,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#8C8C8C",
+   "halo": false,
+   "rotate": 0,
+   "italic": false,
+   "weight": "normal"
+  },
+  {
+   "s": "H2O",
+   "role": "label",
+   "box": {
+    "x": 68.97830963134766,
+    "y": 136.41249084472656,
+    "w": 14.203392028808594,
+    "h": 11.850173950195312
+   },
+   "size": 7.5,
+   "minSize": 5.3999999999999995,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#000000",
+   "halo": false,
+   "rotate": 0,
+   "italic": false,
+   "weight": "normal"
+  },
+  {
+   "s": "Solvent 1",
+   "role": "label",
+   "box": {
+    "x": 21.62297821044922,
+    "y": 155.43394470214844,
+    "w": 24.43404197692871,
+    "h": 7.500137805938721
+   },
+   "size": 6,
+   "minSize": 6,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#8C8C8C",
+   "halo": false,
+   "rotate": 0,
+   "italic": false,
+   "weight": "normal"
+  },
+  {
+   "s": "Solvent 2",
+   "role": "label",
+   "box": {
+    "x": 63.370784759521484,
+    "y": 155.43394470214844,
+    "w": 25.41843605041504,
+    "h": 7.500137805938721
+   },
+   "size": 6,
+   "minSize": 6,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#8C8C8C",
+   "halo": false,
+   "rotate": 0,
+   "italic": false,
+   "weight": "normal"
+  },
+  {
+   "s": "+ temperature T",
+   "role": "label",
+   "box": {
+    "x": 31.786697387695312,
+    "y": 174.43394470214844,
+    "w": 44.829803466796875,
+    "h": 7.5001373291015625
+   },
+   "size": 6,
+   "minSize": 6,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#8C8C8C",
+   "halo": false,
+   "rotate": 0,
+   "italic": true,
+   "weight": "normal"
+  },
+  {
+   "s": "Thermo-ML",
+   "role": "label",
+   "box": {
+    "x": 119.99999237060547,
+    "y": 21.749847412109375,
+    "w": 41.215599060058594,
+    "h": 10.500192642211914
+   },
+   "size": 7.5,
+   "minSize": 7.5,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#5450e4",
+   "halo": false,
+   "rotate": 0,
+   "italic": false,
+   "weight": "bold"
+  },
+  {
+   "s": "Property models",
+   "role": "label",
+   "box": {
+    "x": 133.54443359375,
+    "y": 43.12486267089844,
+    "w": 52.911128997802734,
+    "h": 9.750179290771484
+   },
+   "size": 7,
+   "minSize": 7,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#000000",
+   "halo": false,
+   "rotate": 0,
+   "italic": false,
+   "weight": "normal"
+  },
+  {
+   "s": "ΔGsolv, γ, …",
+   "role": "label",
+   "box": {
+    "x": 214.84632873535156,
+    "y": 42.51986265182495,
+    "w": 36.30047607421875,
+    "h": 10.960166931152344
+   },
+   "size": 7,
+   "minSize": 5.04,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#000000",
+   "halo": false,
+   "rotate": 0,
+   "italic": true,
+   "weight": "normal"
+  },
+  {
+   "s": "Thermodynamic cycle",
+   "role": "label",
+   "box": {
+    "x": 284.5462341308594,
+    "y": 43.12486267089844,
+    "w": 68.90751647949219,
+    "h": 9.750179290771484
+   },
+   "size": 7,
+   "minSize": 7,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#000000",
+   "halo": false,
+   "rotate": 0,
+   "italic": false,
+   "weight": "normal"
+  },
+  {
+   "s": "v1",
+   "role": "label",
+   "box": {
+    "x": 412.6796569824219,
+    "y": 62.4998893737793,
+    "w": 4.640716552734375,
+    "h": 9.180133819580078
+   },
+   "size": 6,
+   "minSize": 4.32,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#8C8C8C",
+   "halo": false,
+   "rotate": 0,
+   "italic": true,
+   "weight": "normal"
+  },
+  {
+   "s": "log S",
+   "role": "label",
+   "box": {
+    "x": 375.4998893737793,
+    "y": 38.4166259765625,
+    "w": 7.5001373291015625,
+    "h": 13.14599609375
+   },
+   "size": 6,
+   "minSize": 6,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#8C8C8C",
+   "halo": false,
+   "rotate": -90,
+   "italic": true,
+   "weight": "normal"
+  },
+  {
+   "s": "Direct-ML",
+   "role": "label",
+   "box": {
+    "x": 119.99999237060547,
+    "y": 77.74984741210938,
+    "w": 35.262367248535156,
+    "h": 10.500192642211914
+   },
+   "size": 7.5,
+   "minSize": 7.5,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#777777",
+   "halo": false,
+   "rotate": 0,
+   "italic": false,
+   "weight": "bold"
+  },
+  {
+   "s": "Solubility model",
+   "role": "label",
+   "box": {
+    "x": 134.64601135253906,
+    "y": 99.12486267089844,
+    "w": 50.70796203613281,
+    "h": 9.750179290771484
+   },
+   "size": 7,
+   "minSize": 7,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#000000",
+   "halo": false,
+   "rotate": 0,
+   "italic": false,
+   "weight": "normal"
+  },
+  {
+   "s": "v1",
+   "role": "label",
+   "box": {
+    "x": 412.6796569824219,
+    "y": 118.49989318847656,
+    "w": 4.640716552734375,
+    "h": 9.180130004882812
+   },
+   "size": 6,
+   "minSize": 4.32,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#8C8C8C",
+   "halo": false,
+   "rotate": 0,
+   "italic": true,
+   "weight": "normal"
+  },
+  {
+   "s": "log S",
+   "role": "label",
+   "box": {
+    "x": 375.499885559082,
+    "y": 94.41662597656244,
+    "w": 7.5001373291015625,
+    "h": 13.14599609375
+   },
+   "size": 6,
+   "minSize": 6,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#8C8C8C",
+   "halo": false,
+   "rotate": -90,
+   "italic": true,
+   "weight": "normal"
+  },
+  {
+   "s": "HybridThermo-ML",
+   "role": "label",
+   "box": {
+    "x": 119.99999237060547,
+    "y": 141.74984741210938,
+    "w": 64.91134643554688,
+    "h": 10.500192642211914
+   },
+   "size": 7.5,
+   "minSize": 7.5,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#00857c",
+   "halo": false,
+   "rotate": 0,
+   "italic": false,
+   "weight": "bold"
+  },
+  {
+   "s": "MSol",
+   "role": "label",
+   "box": {
+    "x": 151.77914428710938,
+    "y": 163.12486267089844,
+    "w": 16.441707611083984,
+    "h": 9.750179290771484
+   },
+   "size": 7,
+   "minSize": 7,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#000000",
+   "halo": false,
+   "rotate": 0,
+   "italic": false,
+   "weight": "normal"
+  },
+  {
+   "s": "S1, S2, J0, J1",
+   "role": "label",
+   "box": {
+    "x": 214.35870361328125,
+    "y": 162.51986265182495,
+    "w": 37.268585205078125,
+    "h": 10.960159301757812
+   },
+   "size": 7,
+   "minSize": 5.04,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#00857c",
+   "halo": false,
+   "rotate": 0,
+   "italic": true,
+   "weight": "bold"
+  },
+  {
+   "s": "Thermodynamic equation",
+   "role": "label",
+   "box": {
+    "x": 278.4406433105469,
+    "y": 163.12486267089844,
+    "w": 81.1186752319336,
+    "h": 9.750179290771484
+   },
+   "size": 7,
+   "minSize": 7,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#000000",
+   "halo": false,
+   "rotate": 0,
+   "italic": false,
+   "weight": "normal"
+  },
+  {
+   "s": "v1",
+   "role": "label",
+   "box": {
+    "x": 412.6796569824219,
+    "y": 182.4998779296875,
+    "w": 4.640716552734375,
+    "h": 9.180145263671875
+   },
+   "size": 6,
+   "minSize": 4.32,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#8C8C8C",
+   "halo": false,
+   "rotate": 0,
+   "italic": true,
+   "weight": "normal"
+  },
+  {
+   "s": "log S",
+   "role": "label",
+   "box": {
+    "x": 375.49989318847656,
+    "y": 158.4166259765625,
+    "w": 7.5001373291015625,
+    "h": 13.14599609375
+   },
+   "size": 6,
+   "minSize": 6,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#8C8C8C",
+   "halo": false,
+   "rotate": -90,
+   "italic": true,
+   "weight": "normal"
+  },
+  {
+   "s": "Prior work",
+   "role": "label",
+   "box": {
+    "x": 464.9999694824219,
+    "y": 71.74984741210938,
+    "w": 35.66081237792969,
+    "h": 10.500192642211914
+   },
+   "size": 7.5,
+   "minSize": 7.5,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#8C8C8C",
+   "halo": false,
+   "rotate": 0,
+   "italic": false,
+   "weight": "normal"
+  },
+  {
+   "s": "This work",
+   "role": "label",
+   "box": {
+    "x": 464.9999694824219,
+    "y": 164.74984741210938,
+    "w": 33.8326530456543,
+    "h": 10.500192642211914
+   },
+   "size": 7.5,
+   "minSize": 7.5,
+   "family": "Invention, Arial, Helvetica, sans-serif",
+   "color": "#00857c",
+   "halo": false,
+   "rotate": 0,
+   "italic": false,
+   "weight": "bold"
+  }
+ ],
+ "strokes": [
+  {
+   "w": 0.4,
+   "tag": "line",
+   "part": ""
+  },
+  {
+   "w": 0.6,
+   "tag": "line",
+   "part": ""
+  },
+  {
+   "w": 0.6,
+   "tag": "rect",
+   "part": "box"
+  },
+  {
+   "w": 0.6,
+   "tag": "path",
+   "part": "arrow-shaft"
+  },
+  {
+   "w": 0.6,
+   "tag": "path",
+   "part": "arrow-shaft"
+  },
+  {
+   "w": 0.6,
+   "tag": "rect",
+   "part": "box"
+  },
+  {
+   "w": 0.6,
+   "tag": "path",
+   "part": "arrow-shaft"
+  },
+  {
+   "w": 0.5,
+   "tag": "line",
+   "part": ""
+  },
+  {
+   "w": 0.5,
+   "tag": "line",
+   "part": ""
+  },
+  {
+   "w": 0.6,
+   "tag": "rect",
+   "part": "box"
+  },
+  {
+   "w": 0.6,
+   "tag": "path",
+   "part": "arrow-shaft"
+  },
+  {
+   "w": 0.5,
+   "tag": "line",
+   "part": ""
+  },
+  {
+   "w": 0.5,
+   "tag": "line",
+   "part": ""
+  },
+  {
+   "w": 0.6,
+   "tag": "rect",
+   "part": "box"
+  },
+  {
+   "w": 0.6,
+   "tag": "path",
+   "part": "arrow-shaft"
+  },
+  {
+   "w": 0.6,
+   "tag": "path",
+   "part": "arrow-shaft"
+  },
+  {
+   "w": 0.6,
+   "tag": "rect",
+   "part": "box"
+  },
+  {
+   "w": 0.6,
+   "tag": "path",
+   "part": "arrow-shaft"
+  },
+  {
+   "w": 0.5,
+   "tag": "line",
+   "part": ""
+  },
+  {
+   "w": 0.5,
+   "tag": "line",
+   "part": ""
+  },
+  {
+   "w": 1.2,
+   "tag": "polyline",
+   "part": ""
+  },
+  {
+   "w": 0.4,
+   "tag": "circle",
+   "part": ""
+  },
+  {
+   "w": 0.4,
+   "tag": "circle",
+   "part": ""
+  },
+  {
+   "w": 0.6,
+   "tag": "line",
+   "part": ""
+  },
+  {
+   "w": 0.6,
+   "tag": "path",
+   "part": "arrow-shaft"
+  },
+  {
+   "w": 0.6,
+   "tag": "path",
+   "part": "arrow-shaft"
+  },
+  {
+   "w": 0.6,
+   "tag": "path",
+   "part": "arrow-shaft"
+  },
+  {
+   "w": 0.4,
+   "tag": "path",
+   "part": "bracket"
+  },
+  {
+   "w": 0.4,
+   "tag": "path",
+   "part": "bracket"
+  }
+ ],
+ "images": [],
+ "anchors": {},
+ "relations": [],
+ "drawn": [],
+ "panels": []
+}

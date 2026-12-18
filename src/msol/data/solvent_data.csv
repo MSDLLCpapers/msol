@@ -1,0 +1,79 @@
+id,solvent,CAS,dd,dp,dh,vm,y1,y2,solvent_class,solvent_class.1,smiles,db_id
+0,"1,3-dmi",80-73-9,14.7,12.4,10.4,109.8,40.1,40.1,amide,polar aprotic,CN1CCN(C1=O)C,1
+1,1-butanol,71-36-3,16.0,5.7,15.8,92.0,24.2,25.0,alcohol,,CCCCO,2
+2,1-chlorobutane,109-69-3,16.2,5.5,2.0,104.5,22.5,23.2,halogenated,,CCCCCl,3
+3,2-butanol,78-92-2,15.8,5.7,14.5,92.0,23.0,22.6,alcohol,,CCC(C)O,4
+4,2-chloro-toluene,95-49-8,19.0,4.9,2.3,117.5,32.2,33.3,halogenated,aromatic,Cc1ccccc1Cl,5
+5,2-methylTHF,96-47-9,16.9,5.0,4.3,100.2,24.8,22.8,ethereal,,O1C(C)CCC1,6
+6,2-methoxyethanol,109-86-4,16.0,8.2,15.0,79.3,42.8,42.8,ethereal,alcohol,COCCO,7
+7,acetic acid,64-19-7,14.5,8.0,13.5,57.6,40.7,27.0,acid,,CC(=O)O,8
+8,Acetone,67-64-1,15.5,10.4,7.0,73.8,24.6,23.0,ketone,,CC(C)=O,9
+9,MeCN,75-05-8,15.3,18.0,6.1,52.9,29.2,28.7,nitrile,,CC#N,10
+10,amyl acetate,628-63-7,15.8,3.3,6.1,148.0,25.8,25.1,ester,,CCCCCOC(C)=O,11
+11,anisole,100-66-3,17.8,4.4,6.9,109.2,29.3,35.0,ethereal,aromatic,COc1ccccc1,12
+12,benzyl alcohol,100-51-6,18.4,6.3,13.7,103.8,38.5,36.8,alcohol,aromatic,OCc1ccccc1,13
+13,butyronitrile,109-74-0,15.3,12.4,5.1,87.9,27.0,27.0,nitrile,,CCCC#N,14
+14,carbitol,111-90-0,16.1,9.2,12.2,136.3,70.0,42.5,ethereal,alcohol,CCOCCOCCO,15
+15,chlorobenzene,108-90-7,19.0,4.3,2.0,102.1,33.0,32.9,halogenated,aromatic,Clc1ccccc1,16
+16,cpme,5614-37-9,16.7,4.3,4.3,115.7,25.2,24.7,ethereal,,COC1CCCC1,17
+17,cumene,98-82-8,18.1,1.2,1.2,139.9,27.7,27.7,aromatic,,CC(C)c1ccccc1,18
+18,cyclohexane,110-82-7,16.8,0.0,0.2,108.9,24.3,24.7,alkane,,C1CCCCC1,19
+19,cyclohexanone,108-94-1,17.8,8.4,5.1,104.2,28.2,34.4,ketone,,O=C1CCCCC1,20
+20,diethyl carbonate,105-58-8,15.1,6.3,3.5,121.7,25.8,25.8,ester,,CCOC(=O)OCC,21
+21,diethylene glycol diethyl ether,112-36-7,15.8,5.9,5.6,179.5,26.9,26.8,ethereal,,CCOCCOCCOCC,22
+22,dimethyl isosorbide,5306-85-4,17.5,6.8,6.7,157.3,33.7,33.7,ethereal,,CO[C@H]1CO[C@H]2[C@@H]1OC[C@H]2OC,23
+23,dioxane,123-91-1,17.5,1.8,9.0,85.7,32.3,32.9,ethereal,,C1COCCO1,24
+24,DMAc,127-19-5,16.8,11.5,9.4,93.0,36.0,33.1,amide,polar aprotic,CC(=O)N(C)C,25
+25,DMF,68-12-2,17.4,13.7,11.3,77.4,36.4,34.4,amide,polar aprotic,CN(C)C=O,26
+26,DMSO,67-68-5,18.4,16.4,10.2,71.3,43.0,42.9,polar aprotic,,CS(C)=O,27
+27,EtOH,64-17-5,15.8,8.8,19.4,58.6,21.7,22.0,alcohol,,CCO,28
+28,EtOAc,141-78-6,15.8,5.3,7.2,98.6,23.5,23.2,ester,,CCOC(C)=O,29
+29,ethyl lactate,97-64-3,16.0,7.6,12.5,115.0,40.4,40.4,alcohol,ester,CCOC(=O)C(C)O,30
+30,ethylene glycol,107-21-1,17.0,11.0,26.0,55.9,47.3,48.4,alcohol,,OCCO,31
+31,ethylene glycol monoethyl ether (2-ethoxy ethanol),110-80-5,15.9,7.2,14.0,97.5,28.1,28.8,alcohol,ethereal,CCOCCO,32
+32,formic acid,64-18-6,14.6,10.0,14.0,37.9,37.7,37.7,acid,,O=CO,33
+33,DME,110-71-4,15.4,6.0,6.0,104.9,20.0,20.0,ethereal,,COCCOC,34
+34,Hexane,110-54-3,14.9,0.0,0.0,131.4,17.9,18.0,alkane,,CCCCCC,35
+35,iso-butyl acetate,110-19-0,15.1,3.7,6.3,133.8,23.0,23.0,ester,,CC(=O)OCC(C)C,36
+36,isoamyl alcohol,123-51-3,15.8,5.2,13.3,109.3,25.7,23.8,alcohol,,CC(C)CCO,37
+37,IPA,67-63-0,15.8,6.1,16.4,76.9,22.6,20.9,alcohol,,CC(C)O,38
+38,IPAc,108-21-4,14.9,4.5,8.2,117.6,22.3,22.3,ester,,CC(=O)OC(C)C,39
+39,mek,78-93-3,16.0,9.0,5.1,90.2,24.0,24.0,ketone,,CCC(C)=O,40
+40,MeOH,67-56-1,14.7,12.3,22.3,40.6,22.3,22.1,alcohol,,CO,41
+41,MeOAc,79-20-9,15.5,7.2,7.6,79.8,24.0,24.5,ester,,COC(C)=O,42
+42,methyl cyclohexane,108-87-2,16.0,0.0,1.0,128.2,26.0,23.3,alkane,,CC1CCCCC1,43
+43,DCM,75-09-2,17.0,7.3,7.1,64.4,25.9,25.9,halogenated,,ClCCl,44
+44,mibk,108-10-1,15.3,6.1,4.1,125.8,23.6,23.5,ketone,,CC(=O)CC(C)C,45
+45,MTBE,1634-04-4,14.8,4.3,5.0,119.8,19.4,17.1,ethereal,,COC(C)(C)C,46
+46,n-amyl alcohol,71-41-0,15.9,5.9,13.9,108.6,23.7,25.4,alcohol,,CCCCCO,47
+47,n-butyl acetate,123-86-4,15.8,3.7,6.3,132.6,25.3,24.8,ester,,CCCCOC(C)=O,48
+48,Heptane,142-82-5,15.3,0.0,0.0,147.0,19.7,19.8,alkane,,CCCCCCC,49
+49,n-propanol,71-23-8,16.0,6.8,17.4,75.1,23.3,23.3,alcohol,,CCCO,50
+50,n-propyl acetate,109-60-4,15.3,4.3,7.6,115.8,23.9,23.9,ester,,CCCOC(C)=O,51
+51,NMP,872-50-4,18.0,12.3,7.2,96.6,40.2,44.6,amide,polar aprotic,CN1CCCC1=O,52
+52,pgme,107-98-2,15.6,6.3,11.6,98.2,70.7,29.9,ethereal,alcohol,COCC(C)O,53
+53,propionic acid,79-09-4,14.7,5.3,12.4,75.0,26.2,26.2,acid,,CCC(=O)O,54
+54,propylene carbonate,108-32-7,20.0,18.0,4.1,85.2,41.9,41.4,ester,,CC1COC(=O)O1,55
+55,propylene glycol,57-55-6,16.8,10.4,21.3,73.7,36.0,45.6,alcohol,,CC(O)CO,56
+56,pyridine,110-86-1,19.0,8.8,5.9,80.9,37.3,36.7,polar aprotic,,c1ccncc1,57
+57,sulfolane,126-33-0,17.8,17.4,8.7,95.3,35.5,56.0,polar aprotic,,O=S1(=O)CCCC1,58
+58,t-amyl alcohol,75-85-4,15.3,6.1,13.3,109.6,20.7,21.9,alcohol,,CCC(C)(C)O,59
+59,t-butanol,75-65-0,15.2,5.1,14.7,95.8,20.7,21.3,alcohol,,CC(C)(C)O,60
+60,THF,109-99-9,16.8,5.7,8.0,81.9,25.8,26.7,ethereal,,C1CCOC1,61
+61,Toluene,108-88-3,18.0,1.4,2.0,106.6,27.8,27.9,aromatic,,Cc1ccccc1,62
+62,triethylamine,121-44-8,15.5,0.4,1.0,139.7,20.7,20.2,polar aprotic,,CCN(CC)CC,63
+63,trifluoroacetic acid,76-05-1,15.6,9.7,11.4,77.1,13.6,13.5,acid,,O=C(O)C(F)(F)F,64
+64,H2O,7732-18-5,15.5,16.0,42.3,18.0,72.0,72.0,aqueous,,O,65
+65,xylene,95-47-6,17.8,1.0,3.1,121.1,29.5,29.6,aromatic,,Cc1ccccc1C,66
+66,octanol,111-87-5,,,,,,,alcohol,,CCCCCCCCO,145
+67,p-xylene,106-42-3,,,,,,,aromatic,,CC1=CC=C(C)C=C1,146
+68,isobutanol,78-83-1,,,,,,,alcohol,,CC(C)CO,147
+69,cyrene,53716-82-8,,,,,,,polar aprotic,,[C@H]12CCC([C@H](OC1)O2)=O,148
+70,diglyme,111-96-6,,,,,,,ethereal,,COCCOCCOC,149
+71,dioxolane,646-06-0,,,,,,,ethereal,,O1CCOC1,150
+72,heptanol,111-70-6,,,,,,,alcohol,,OCCCCCCC,151
+73,hexanol,111-27-3,,,,,,,alcohol,,CCCCCCO,152
+74,t-amyl methyl ether,994-05-8,,,,,,,ethereal,,O(C(C)(C)CC)C,153
+75,diethylene glycol,111-46-6,,,,,,,alcohol,ethereal,OCCOCCO,154
+76,isoamyl acetate,123-92-2,,,,,,,ester,,O=C(OCCC(C)C)C,155
+77,DCE,107-06-2,,,,,,,halogenated,,ClCCCl,156
